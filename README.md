@@ -3,7 +3,9 @@
 Homebrew casks for my apps.
 
 ```sh
-brew install --cask nunziogianfelice/tap/insonnia
+brew tap nunziogianfelice/tap
+brew trust nunziogianfelice/tap   # recent Homebrew asks you to trust third-party taps once
+brew install --cask insonnia
 ```
 
 | Cask | Description |
