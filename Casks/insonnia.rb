@@ -4,7 +4,7 @@ cask "insonnia" do
 
   url "https://github.com/nunziogianfelice/insonnia/releases/download/v#{version}/Insonnia-#{version}.pkg"
   name "Insonnia"
-  desc "Menu bar app to keep the Mac awake with the lid closed, with a timer and battery guard"
+  desc "Menu bar app to stay awake with the lid closed, with timer and battery guard"
   homepage "https://github.com/nunziogianfelice/insonnia"
 
   livecheck do
@@ -12,7 +12,7 @@ cask "insonnia" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   pkg "Insonnia-#{version}.pkg"
 
